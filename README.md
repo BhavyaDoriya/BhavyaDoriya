@@ -91,7 +91,11 @@
   <a href="mailto:bhavyadoriya2007@gmail.com">
     <img src="https://img.shields.io/badge/Email-Drop_a_Message-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="https://bhavya-doriya-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore_My_World-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/bhavya-doriya">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</div>
+  
+</div>>
