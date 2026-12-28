@@ -1,9 +1,3 @@
- Suggested Actions:
- 1. Check Windows Service SnowflakeToPiService on 10.96.8.132 (sc query SnowflakeToPiService).
- 2. Inspect latest log and Errors log in C:\Services\SnowflakeToPi\Logs\ .
- 3. Restart the service if stopped and verify SAP Heartbeat resumes incrementing.
-
-
 <div align="center">
   <img src="charmeleon-game-banner.svg" width="100%" alt="Charmeleon Engineer Banner" />
 </div>
