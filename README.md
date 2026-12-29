@@ -1,3 +1,21 @@
+1. Open SnowflakeToPi_Errors_<date>.log in C:\Services\SnowflakeToPi\Logs\ on 10.96.8.132.
+
+
+2. Check Snowflake connectivity, warehouse status, or PAT expiry (HTTP 401/403).
+
+
+3. Confirm SAP Fail Status returns to 0 on the next cycle (:25, :55, or 00:01 IST).
+
+
+1. Open AF Tables SAP_QM_Mapping or SAP_Prod_Mapping in SF - DFPCL.
+
+
+2. Add the missing key(s) from Status Message and click Check In (check Errors log if truncated at 250 chars).
+
+
+3. Confirm SAP Unmapped Count clears to 0 on the next cycle (no restart needed).
+
+
 <div align="center">
   <img src="charmeleon-game-banner.svg" width="100%" alt="Charmeleon Engineer Banner" />
 </div>
